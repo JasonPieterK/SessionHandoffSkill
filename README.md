@@ -1,6 +1,12 @@
-# SessionHandoff
+<h1 align="center">SessionHandoff</h1>
 
-A [Claude Code](https://claude.com/claude-code) skill that splits the work in your current conversation across several fresh sessions and writes one ready-to-paste handoff prompt for each.
+<p align="center">A <a href="https://claude.com/claude-code">Claude Code</a> skill that splits the work in your current conversation across several fresh sessions and writes one ready-to-paste handoff prompt for each.</p>
+
+<p align="center">
+  <img src="https://shieldcn.dev/badge/stack-Claude%20Code%20skill-0a0a0a.svg" alt="stack: Claude Code skill">
+  <img src="https://shieldcn.dev/badge/license-MIT-7c3aed.svg" alt="license: MIT">
+  <img src="https://shieldcn.dev/github/stars/JasonPieterK/SessionHandoffSkill.svg" alt="GitHub stars">
+</p>
 
 ## What it does
 
